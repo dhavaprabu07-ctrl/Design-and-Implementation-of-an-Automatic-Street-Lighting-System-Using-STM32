@@ -182,7 +182,7 @@ void loop()
 ~~~
 ## Circuit Connections
 
-<img width="947" height="840" alt="image" src="https://github.com/user-attachments/assets/3032b02c-d4c2-47b3-b970-f20e6d50ad9f" />
+<img width="952" height="563" alt="image" src="https://github.com/user-attachments/assets/b0ff59bf-97c4-4401-8525-39abc6a408eb" />
 
 
 ### Potentiometer – LDR Simulation
@@ -284,6 +284,9 @@ Streetlight: ON
 ~~~
 
 ---
+## Received output
+
+<img width="947" height="207" alt="image" src="https://github.com/user-attachments/assets/386fd53c-9301-4cc8-a08d-7350890ddb64" />
 
 ## Working
 
